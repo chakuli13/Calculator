@@ -1,5 +1,8 @@
 **React Calculator**
 
+**live view:**
+https://calculator-khaki-eta.vercel.app/
+
 A simple and responsive calculator built using React.js.
 
 --Features--
