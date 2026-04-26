@@ -1,0 +1,66 @@
+.buttonsContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.button {
+  width: 55px;
+  height: 55px;
+  margin: 5px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  background-color: #2d2d44;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  background-color: #4e4eff;
+  transform: scale(1.05);
+}
+
+.button:active {
+  transform: scale(0.95);
+}
+
+
+.button:nth-child(1) {
+  background-color: #ff9500; 
+}
+
+/* .button:nth-last-child(2) {
+  background-color: #3bffb4; 
+} */
+
+/* = button */
+.button:nth-child(1) {
+  background-color: #ff9500;
+}
+
+/* + */
+.button:nth-child(5) {
+  background-color: #ff9500;
+}
+
+/* - */
+.button:nth-child(9) {
+  background-color: #ff9500;
+}
+
+/* * */
+.button:nth-child(13) {
+  background-color: #ff9500;
+}
+
+/* / */
+.button:nth-child(14) {
+  background-color: #ff3b3b;
+}
+
+/* C */
+.button:nth-child(16) {
+  background-color: #986767;
+}

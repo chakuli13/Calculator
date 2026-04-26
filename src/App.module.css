@@ -1,0 +1,9 @@
+
+.calculator {
+  width: 260px;
+  margin: 60px auto;
+  padding: 15px;
+  border-radius: 12px;
+  background-color: #1e1e2f;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
